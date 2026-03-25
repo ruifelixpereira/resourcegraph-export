@@ -1,0 +1,26 @@
+{
+  "name": "resourcegraph-export",
+  "version": "1.0.0",
+  "main": "dist/functions/resourceGraphExport.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rm -rf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Exports Azure Resource Graph data to Blob Storage on a daily schedule",
+  "dependencies": {
+    "@azure/arm-resourcegraph": "^4.2.1",
+    "@azure/functions": "^4.11.2",
+    "@azure/identity": "^4.13.1",
+    "@azure/storage-blob": "^12.31.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}

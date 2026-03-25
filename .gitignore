@@ -1,0 +1,7 @@
+local.settings.json
+dist/
+node_modules/
+.funcignore
+*.js.map
+
+zzMYLOG.md
